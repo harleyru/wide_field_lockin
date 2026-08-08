@@ -1,0 +1,16 @@
+# Acquisition and analysis
+numpy
+h5py
+matplotlib
+packaging
+
+# heliCam C4 (GenICam/GenTL access; also requires the vendor GenTL producer,
+# see README "Camera driver")
+harvesters
+
+# CEYEAR 1466 signal generator (VISA over LAN)
+pyvisa
+pyvisa-py
+
+# Swabian Instruments Pulse Streamer 8/2
+pulsestreamer
