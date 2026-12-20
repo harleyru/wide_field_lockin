@@ -130,4 +130,4 @@ added upon publication).
 
 ## License
 
-MIT — see `LICENSE`.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
